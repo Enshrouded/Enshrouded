@@ -1,16 +1,18 @@
 # Syed Muzammil Quadri
 
-**Android development · Machine learning · Data analysis**
+**Computer Science student · Artificial Intelligence & Machine Learning**
 
-I build Android prototypes in Kotlin and explore machine learning with Python. Two questions guide my recent work. How does an app decide which question to ask next? And when a model scores higher, how much of that difference comes from the data split?
+I’m Muzammil, a Computer Science student interested in AI and machine learning. One question I keep coming back to is how much a model’s predictions change when you train it on a different sample. I also enjoy building Android apps.
+
+Outside of tech, I’m a little curious about live-action role-playing (LARP).
 
 ## Selected work
 
-### [HAKEEM](https://github.com/Enshrouded/HAKEEM) · Android health companion
+### [Asclepius](https://github.com/Enshrouded/Asclepius) · Android health companion
 
-A Kotlin and Jetpack Compose prototype that combines a dashboard, a symptom questionnaire and an optional Gemini integration. The questionnaire uses explicit rules for follow-up questions. The dashboard uses simulated vitals.
+A Kotlin and Jetpack Compose prototype with a wellness dashboard, daily logs, reminders and optional AI-assisted reports. This is the NVIDIA API edition of [Qutubuddin’s Asclepius project](https://github.com/mqutubm/Asclepius). The debug build uses a demo account and simulated wearable data.
 
-[Follow the questionnaire](https://github.com/Enshrouded/HAKEEM/blob/master/app/src/main/java/com/healthauto/screen/SymptomCheckerScreen.kt) · [Read the decision logic](https://github.com/Enshrouded/HAKEEM/blob/master/app/src/main/java/com/healthauto/triage/TriageEngine.kt) · [Inspect the data flow](https://github.com/Enshrouded/HAKEEM/blob/master/app/src/main/java/com/healthauto/repository/HealthRepository.kt)
+[Explore the dashboard](https://github.com/Enshrouded/Asclepius/blob/main/feature/dashboard/src/main/java/com/health/companion/feature/dashboard/DashboardScreen.kt) · [Trace a reminder](https://github.com/Enshrouded/Asclepius/blob/main/core/reminder/src/main/java/com/health/companion/core/reminder/MedicationReminderScheduler.kt) · [Read the AI service](https://github.com/Enshrouded/Asclepius/blob/main/core/ai/src/main/java/com/health/companion/core/ai/service/NvidiaHealthAiService.kt)
 
 ### [Iris experiments](https://github.com/Enshrouded/datasets-and-plots-for-iris-dataset) · Classification and visualization
 
@@ -26,7 +28,6 @@ I compared a linear support vector classifier with grid search and randomized se
 | Machine learning | scikit-learn, support vector machines, cross-validation, PCA, LDA, K-means |
 | Data and graphs | Python, Jupyter, pandas, NumPy, Matplotlib, NetworkX, PageRank |
 
-I’m interested in reproducible model evaluation, graph analysis and the design of mobile interfaces that make decision logic easier to follow.
+I’d be happy to connect with people working on applied machine learning, graph analysis or Android projects.
 
 [Email me](mailto:muzammilsyed640@gmail.com) about technical collaborations and professional opportunities.
-
