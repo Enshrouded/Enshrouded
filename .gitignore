@@ -1,0 +1,18 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+credentials.json
+service-account*.json
+# Local tools
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Local drafts and generated activity
+/drafts/
+/random_file.txt
+
