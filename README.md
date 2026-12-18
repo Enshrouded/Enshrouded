@@ -8,7 +8,7 @@
 
 I’m **Syed Muzammil Quadri**, a Computer Science student pursuing a **B.E. in Artificial Intelligence and Machine Learning** at Methodist College of Engineering & Technology in Hyderabad (2024–2028). I like testing how language models run on everyday hardware and building Android apps.
 
-I served as **Public Relations Manager at The Literary Society MCET** from April to September 2026. Outside of tech, I’m a little curious about live-action role-playing (LARP).
+I served as **Public Relations Manager at The Literary Society MCET** from April to September 2026.
 
 ## Projects
 
