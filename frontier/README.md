@@ -1,10 +1,11 @@
 # Frontier artwork
 
-The [profile](../README.md) follows a trail from a sunset over town to a camp in the mountains. The illustrations are original and self-contained. No external fonts, scripts or image services are required.
+The [profile](../README.md) follows a trail from a sunset over town to a camp in the mountains. Each illustration uses self-contained SVG and CSS. No external scripts, fonts or image services are required.
 
-- **high-noon.svg** opens with two brief flashes, a spin and a title reveal. The introduction plays once. Dust and distant birds move independently.
-- **to-*.svg** labels the three navigation links. Their destinations live in the profile Markdown.
-- **iris-trail.svg** and **asclepius-trail.svg** illustrate the two project entries. The linked notebooks and Kotlin sources are listed below each illustration.
-- **badge-*.svg** marks each skill group. **campfire.svg** closes the page with an email link.
+- **high-noon.svg** opens with two shots and a twirl. After the title appears, a 12-second loop keeps the revolver on the right. Birds and dust move independently.
+- **to-*.svg** adds a passing glint to each wooden sign. Navigation targets live in the profile Markdown.
+- **syntony-trail.svg**, **iris-trail.svg** and **asclepius-trail.svg** show a signal meter, a flower moving in the wind and a compass with a pulse trace. The meter is decorative. The project link leads to the actual benchmark results.
+- **badge-*.svg** marks the skill groups with rotating highlights.
+- **campfire.svg** links to email. Watch for the shooting star above the fire.
 
-The artwork uses CSS inside the SVGs. Enabling reduced motion displays the finished illustration immediately. The profile keeps names, skills and project details in ordinary text for readers who disable images.
+The artwork follows the device’s reduced-motion preference. The name, skills, projects and contact links also appear in text.
